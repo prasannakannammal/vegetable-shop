@@ -1,0 +1,320 @@
+/* Base Style */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0fdf0; /* Very pale, soft green for the outside page */
+}
+
+/* Ad Container - The main rectangular box */
+.ad-container {
+    width: 1000px; /* Increased width for better spacing */
+    max-width: 95vw; /* Ensures it's responsive on smaller screens */
+    background-color: #e6fae6; /* Light green background for the ad itself */
+    border-radius: 25px; /* Slightly more rounded */
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25); /* More prominent shadow */
+    overflow: hidden; /* Ensures content doesn't spill out */
+    padding: 35px; /* Increased internal padding */
+    display: flex;
+    flex-direction: column;
+    gap: 35px; /* Increased spacing between sections */
+    box-sizing: border-box; /* Include padding in width calculation */
+}
+
+/* Header Styling */
+.header-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #c8e6c9;
+    flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+}
+
+.logo {
+    display: flex; /* To center the icon if needed */
+    align-items: center;
+}
+
+.logo-icon {
+    width: 65px; /* Slightly larger logo */
+    height: auto;
+    margin-right: 20px;
+}
+
+.delivery-info {
+    flex-grow: 1;
+    margin-right: 30px;
+    min-width: 300px; /* Ensures text has enough space before wrapping */
+}
+
+.delivery-info h1 {
+    color: #4caf50;
+    font-size: 1.6em;
+    margin: 0;
+    font-weight: 600;
+}
+
+.delivery-info h2 {
+    color: #388e3c;
+    font-size: 3.8em; /* Larger main heading */
+    margin: 5px 0 10px;
+    font-weight: 700;
+}
+
+.delivery-info p {
+    color: #555;
+    margin: 0;
+    font-size: 1.15em;
+}
+
+.website-link-header {
+    background-color: #ffc107;
+    color: #333;
+    padding: 15px 35px; /* Slightly more padding */
+    border-radius: 35px; /* More rounded */
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.15em;
+    white-space: nowrap;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.website-link-header:hover {
+    background-color: #ffa000;
+    transform: translateY(-2px);
+}
+
+/* Main Content Section */
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px; /* Increased gap */
+    align-items: flex-start;
+    flex-wrap: wrap; /* Allow columns to wrap */
+}
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px; /* Spacing between mockup and button */
+    position: relative;
+    flex-basis: 400px; /* Fixed width for left column, adjust as needed */
+    flex-grow: 1; /* Allow it to grow if space permits */
+    max-width: 45%; /* Prevent it from getting too wide */
+    min-width: 350px; /* Minimum width before wrapping */
+}
+
+.mobile-app-mockup {
+    position: relative;
+    width: 100%; /* Fill left column width */
+    padding-bottom: 120%; /* Aspect ratio (e.g., 4:5 phone aspect) */
+    background-color: #333; /* Phone body color */
+    border-radius: 35px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4); /* Deeper shadow for realism */
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-screen-img {
+    position: absolute;
+    top: 5%; /* Inset the screen slightly */
+    left: 5%;
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 25px; /* Match phone screen curvature */
+    box-shadow: inset 0 0 10px rgba(0,0,0,0.2);
+}
+
+.delivery-person-img {
+    position: absolute;
+    bottom: -60px; /* Adjust as needed for person to stand on "ground" */
+    right: -60px; /* Adjust to place them beside the phone */
+    width: 280px; /* Larger delivery person */
+    height: auto;
+    z-index: 2;
+    filter: drop-shadow(8px 8px 15px rgba(0, 0, 0, 0.4)); /* Stronger, more realistic shadow */
+    pointer-events: none; /* Allows clicks to pass through to elements behind */
+}
+
+
+.order-button-inside {
+    background-color: #4caf50;
+    color: #fff;
+    padding: 20px 55px;
+    border: none;
+    border-radius: 45px;
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(76, 175, 80, 0.6);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.order-button-inside:hover {
+    background-color: #388e3c;
+    transform: translateY(-3px);
+}
+
+/* Product Showcase Styling */
+.product-showcase {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px; /* Spacing between product items */
+    flex-grow: 1;
+    flex-basis: 500px; /* Fixed width for product showcase */
+    max-width: 50%; /* Prevent it from getting too wide */
+    min-width: 400px; /* Minimum width before wrapping */
+}
+
+.product-item {
+    background-color: #ffffff;
+    border: 1px solid #d4edda;
+    border-radius: 18px; /* Slightly more rounded cards */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.product-img {
+    width: 140px; /* Larger product images */
+    height: 140px;
+    object-fit: cover;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    border: 4px solid #ffc107; /* Thicker accent border */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product-item p {
+    font-weight: 600;
+    color: #388e3c;
+    font-size: 1.2em; /* Larger product text */
+    margin: 5px 0 0;
+}
+
+/* Footer Styling */
+.footer-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: #fff;
+    padding: 25px 35px; /* Increased footer padding */
+    border-radius: 0 0 25px 25px; /* Match ad container curvature */
+    font-size: 1em;
+    margin: -35px; /* Compensate for ad-container padding to reach edges */
+    margin-top: 0; /* No top margin */
+    width: auto; /* Let it fill parent */
+    box-sizing: border-box; /* Include padding in width */
+    flex-wrap: wrap; /* Allow footer items to wrap */
+}
+
+.contact-info {
+    max-width: 65%; /* More space for address */
+    flex-grow: 1;
+    min-width: 300px; /* Ensure readability */
+}
+
+.contact-info p, .hours-info p {
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+.contact-info span {
+    color: #ffc107;
+    font-weight: 700;
+    font-size: 1.1em;
+}
+
+.hours-info p {
+    color: #a5d6a7;
+    font-size: 1.05em;
+    font-weight: 600;
+    text-align: right; /* Align hours to the right */
+}
+
+.hours-info strong {
+    color: #ffeb3b; /* Brighter yellow for emphasis */
+}
+
+/* Responsive adjustments */
+@media (max-width: 1050px) {
+    .ad-container {
+        width: 90%;
+        padding: 25px;
+        gap: 25px;
+    }
+    .header-section, .main-content, .footer-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+    .website-link-header, .order-button-inside {
+        width: 80%;
+        max-width: 350px;
+        text-align: center;
+    }
+    .delivery-info {
+        margin-right: 0;
+        min-width: unset;
+    }
+    .left-column, .product-showcase {
+        max-width: 100%;
+        min-width: unset;
+        width: 100%;
+    }
+    .mobile-app-mockup {
+        width: 300px; /* Keep phone size reasonable */
+        padding-bottom: 150%; /* Adjust aspect ratio */
+    }
+    .delivery-person-img {
+        width: 200px; /* Smaller delivery person */
+        bottom: -40px;
+        right: -40px;
+    }
+    .product-showcase {
+        grid-template-columns: 1fr; /* Stack products vertically on small screens */
+    }
+    .footer-section {
+        margin: -25px;
+        margin-top: 0;
+        padding: 20px;
+    }
+    .contact-info, .hours-info {
+        max-width: 100%;
+        text-align: center;
+    }
+    .hours-info p {
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .delivery-info h2 {
+        font-size: 2.8em;
+    }
+    .ad-container {
+        border-radius: 15px;
+    }
+    .header-section, .footer-section {
+        border-radius: 0;
+    }
+}

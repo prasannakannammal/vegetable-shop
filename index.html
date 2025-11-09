@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best Quality Fruits</title>
+
+<!-- 🌈 CSS Styling -->
+<style>
+    body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(120deg, #fffaf0, #ffe6e6);
+        color: #333;
+        margin: 0;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .info-card {
+        background-color: #fff;
+        padding: 30px 40px;
+        border-radius: 20px;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        max-width: 600px;
+        width: 100%;
+        line-height: 1.8;
+    }
+
+    h2 {
+        text-align: center;
+        color: #e63946;
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .item {
+        display: flex;
+        align-items: flex-start;
+        margin-bottom: 18px;
+    }
+
+    .item span.icon {
+        font-size: 28px;
+        margin-right: 12px;
+    }
+
+    .label {
+        font-weight: bold;
+        color: #222;
+    }
+
+    .highlight {
+        color: #e63946;
+        font-weight: bold;
+    }
+
+    #status {
+        text-align: center;
+        font-size: 18px;
+        margin-top: 15px;
+        font-weight: bold;
+        color: green;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 14px;
+        color: #555;
+    }
+</style>
+</head>
+
+<body>
+<!-- 🍎 HTML Structure -->
+<div class="info-card">
+    <h2>🍎 Best Quality Fruits</h2>
+
+    <div class="item">
+        <span class="icon">📞</span>
+        <div><span class="label">Phone:</span> 63833 79431</div>
+    </div>
+
+    <div class="item">
+        <span class="icon">🏡</span>
+        <div>
+            <span class="label">Address:</span> 24/7 Freshkoo Shop opposite to Indian Bank, 
+            Paramathi (po), P.Velur (tk), Namakkal (dt).
+        </div>
+    </div>
+
+    <div class="item">
+        <span class="icon">⏰</span>
+        <div><span class="label">Service Hour:</span> <span class="highlight">05:00 AM - 09:00 PM</span></div>
+    </div>
+
+    <p id="status">Checking service status...</p>
+</div>
+
+<footer>© 2025 Best Quality Fruits | All rights reserved.</footer>
+
+<!-- ⚙️ JavaScript -->
+<script>
+    function checkServiceStatus() {
+        const now = new Date();
+        const hours = now.getHours();
+        const minutes = now.getMinutes();
+        const currentTime = hours + minutes / 60;
+
+        const openTime = 5;  // 05:00 AM
+        const closeTime = 21; // 09:00 PM
+        const status = document.getElementById("status");
+
+        if (currentTime >= openTime && currentTime < closeTime) {
+            status.textContent = "🟢 We’re Open! Come visit us now!";
+            status.style.color = "green";
+        } else {
+            status.textContent = "🔴 We’re Closed! Opens again at 05:00 AM.";
+            status.style.color = "red";
+        }
+    }
+
+    checkServiceStatus();
+</script>
+
+</body>
+</html>
